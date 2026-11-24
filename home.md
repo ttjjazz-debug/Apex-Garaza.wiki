@@ -1,6 +1,6 @@
 # Apex Garaža
 
-Sva avtomobilska navdušenca in ustanovitelja izmišljene avtohiše Apex Garaža. Specializirala sva se za prodajo rabljenih športnih avtomobilov. V najini ponudbi so tako avtomobili za vsakdanjo vožnjo kot zmogljivejši modeli za tiste, ki radi sedejo za volan že zaradi užitka v vožnji.
+Sva avtomobilska navdušenca in ustanovitelja avtohiše Apex Garaža. Specializirala sva se za prodajo rabljenih športnih avtomobilov. V najini ponudbi so tako avtomobili za vsakdanjo vožnjo kot zmogljivejši modeli za tiste, ki radi sedejo za volan že zaradi užitka v vožnji.
 
 ## Kako sva začela
 
